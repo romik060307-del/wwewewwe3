@@ -1,0 +1,17 @@
+YMOR V3.7.6.8 — PETUNJUK BUILD APK DENGAN GITHUB
+
+1. Ekstrak YMOR-GITHUB-MANUAL-V3.7.6.8-KOTLIN-RETRY-FIX.zip.
+2. Buka repository GitHub YMOR.
+3. Ganti Ymor-Android-Project.zip di root repository dengan file dari paket ini.
+4. Ganti .github/workflows/build-apk.yml dengan workflow dari paket ini.
+   Lokasi harus persis: .github/workflows/build-apk.yml
+5. Pastikan hanya ada satu ZIP source proyek di root repository.
+6. Buka Actions > Build Ymor APK > Run workflow.
+7. Jika job berhasil, unduh artifact Ymor-Android-APK yang berisi Ymor.apk dan checksum.
+
+CATATAN:
+- Paket ini adalah source dan workflow, bukan APK yang sudah dikompilasi.
+- V3.7.6.8 memperbaiki unresolved reference restartEndedPlaybackIfNeeded pada ExoPlaybackBenchmarkPlayer.
+- Log terakhir menunjukkan Opus berhasil dibangun untuk arm64-v8a dan armeabi-v7a serta shared compile berhasil.
+- Keberhasilan build APK final tetap harus dipastikan melalui GitHub Actions.
+- Periksa dan batasi API key di source sebelum membuat repository publik.
